@@ -1,4 +1,36 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/ig",
+      "destination": "https://play.google.com/store/apps/details?id=co.inoutapp.android&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dbio",
+      "permanent": false
+    },
+    {
+      "source": "/tt",
+      "destination": "https://play.google.com/store/apps/details?id=co.inoutapp.android&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dbio",
+      "permanent": false
+    },
+    {
+      "source": "/th",
+      "destination": "https://play.google.com/store/apps/details?id=co.inoutapp.android&referrer=utm_source%3Dthreads%26utm_medium%3Dsocial%26utm_campaign%3Dbio",
+      "permanent": false
+    },
+    {
+      "source": "/yt",
+      "destination": "https://play.google.com/store/apps/details?id=co.inoutapp.android&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dbio",
+      "permanent": false
+    },
+    {
+      "source": "/fb",
+      "destination": "https://play.google.com/store/apps/details?id=co.inoutapp.android&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dbio",
+      "permanent": false
+    },
+    {
+      "source": "/x",
+      "destination": "https://play.google.com/store/apps/details?id=co.inoutapp.android&referrer=utm_source%3Dx%26utm_medium%3Dsocial%26utm_campaign%3Dbio",
+      "permanent": false
+    }
+  ]
 }
