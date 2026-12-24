@@ -1,6 +1,65 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://inoutcc.app/</loc></url>
+  <url><loc>https://inoutcc.app/calories</loc></url>
+  <url><loc>https://inoutcc.app/calories/banana</loc></url>
+  <url><loc>https://inoutcc.app/calories/apple</loc></url>
+  <url><loc>https://inoutcc.app/calories/orange</loc></url>
+  <url><loc>https://inoutcc.app/calories/strawberries</loc></url>
+  <url><loc>https://inoutcc.app/calories/blueberries</loc></url>
+  <url><loc>https://inoutcc.app/calories/grapes</loc></url>
+  <url><loc>https://inoutcc.app/calories/mango</loc></url>
+  <url><loc>https://inoutcc.app/calories/pineapple</loc></url>
+  <url><loc>https://inoutcc.app/calories/watermelon</loc></url>
+  <url><loc>https://inoutcc.app/calories/avocado</loc></url>
+  <url><loc>https://inoutcc.app/calories/egg</loc></url>
+  <url><loc>https://inoutcc.app/calories/egg-white</loc></url>
+  <url><loc>https://inoutcc.app/calories/boiled-egg</loc></url>
+  <url><loc>https://inoutcc.app/calories/scrambled-eggs</loc></url>
+  <url><loc>https://inoutcc.app/calories/greek-yogurt</loc></url>
+  <url><loc>https://inoutcc.app/calories/cottage-cheese</loc></url>
+  <url><loc>https://inoutcc.app/calories/milk</loc></url>
+  <url><loc>https://inoutcc.app/calories/cheddar-cheese</loc></url>
+  <url><loc>https://inoutcc.app/calories/butter</loc></url>
+  <url><loc>https://inoutcc.app/calories/chicken-breast</loc></url>
+  <url><loc>https://inoutcc.app/calories/chicken-thigh</loc></url>
+  <url><loc>https://inoutcc.app/calories/turkey-breast</loc></url>
+  <url><loc>https://inoutcc.app/calories/ground-beef</loc></url>
+  <url><loc>https://inoutcc.app/calories/bacon</loc></url>
+  <url><loc>https://inoutcc.app/calories/salmon</loc></url>
+  <url><loc>https://inoutcc.app/calories/tuna</loc></url>
+  <url><loc>https://inoutcc.app/calories/shrimp</loc></url>
+  <url><loc>https://inoutcc.app/calories/white-rice</loc></url>
+  <url><loc>https://inoutcc.app/calories/brown-rice</loc></url>
+  <url><loc>https://inoutcc.app/calories/pasta</loc></url>
+  <url><loc>https://inoutcc.app/calories/quinoa</loc></url>
+  <url><loc>https://inoutcc.app/calories/couscous</loc></url>
+  <url><loc>https://inoutcc.app/calories/oatmeal</loc></url>
+  <url><loc>https://inoutcc.app/calories/white-bread</loc></url>
+  <url><loc>https://inoutcc.app/calories/whole-wheat-bread</loc></url>
+  <url><loc>https://inoutcc.app/calories/bagel</loc></url>
+  <url><loc>https://inoutcc.app/calories/croissant</loc></url>
+  <url><loc>https://inoutcc.app/calories/tortilla</loc></url>
+  <url><loc>https://inoutcc.app/calories/pancakes</loc></url>
+  <url><loc>https://inoutcc.app/calories/potato</loc></url>
+  <url><loc>https://inoutcc.app/calories/sweet-potato</loc></url>
+  <url><loc>https://inoutcc.app/calories/broccoli</loc></url>
+  <url><loc>https://inoutcc.app/calories/carrots</loc></url>
+  <url><loc>https://inoutcc.app/calories/cucumber</loc></url>
+  <url><loc>https://inoutcc.app/calories/black-beans</loc></url>
+  <url><loc>https://inoutcc.app/calories/chickpeas</loc></url>
+  <url><loc>https://inoutcc.app/calories/lentils</loc></url>
+  <url><loc>https://inoutcc.app/calories/hummus</loc></url>
+  <url><loc>https://inoutcc.app/calories/almonds</loc></url>
+  <url><loc>https://inoutcc.app/calories/walnuts</loc></url>
+  <url><loc>https://inoutcc.app/calories/peanut-butter</loc></url>
+  <url><loc>https://inoutcc.app/calories/olive-oil</loc></url>
+  <url><loc>https://inoutcc.app/calories/honey</loc></url>
+  <url><loc>https://inoutcc.app/calories/pizza</loc></url>
+  <url><loc>https://inoutcc.app/calories/hamburger</loc></url>
+  <url><loc>https://inoutcc.app/calories/french-fries</loc></url>
+  <url><loc>https://inoutcc.app/calories/glazed-doughnut</loc></url>
+  <url><loc>https://inoutcc.app/calories/dark-chocolate</loc></url>
   <url><loc>https://inoutcc.app/privacy</loc></url>
   <url><loc>https://inoutcc.app/terms</loc></url>
   <url><loc>https://inoutcc.app/delete-account</loc></url>
